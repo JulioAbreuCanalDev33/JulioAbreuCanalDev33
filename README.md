@@ -18,9 +18,9 @@
 
 ## 🧠 Sobre mim
 
-Estudante de **Ciências da Computação** e desenvolvedor com foco em **back-end**, mas que gosta de acompanhar o ciclo completo: do banco de dados e das regras de negócio até a interface que a pessoa usa.
+Estudante de **Ciências da Computação** e desenvolvedor com foco em **back-end**, que gosta de acompanhar o ciclo completo: do banco de dados e das regras de negócio até a interface que a pessoa usa.
 
-Comecei com PHP estruturado e APIs REST, migrei para frameworks como Laravel e Slim, e hoje estou cada vez mais em **TypeScript, React/Next.js e Supabase**, sempre com atenção a segurança (RLS, autenticação, validação), código limpo e boas práticas.
+Comecei com PHP estruturado e APIs REST, passei por Laravel e Slim e hoje estou cada vez mais em **TypeScript, React/Next.js e Supabase**, com atenção especial a segurança (RLS, autenticação e validação), código limpo e boas práticas.
 
 Gosto de transformar sistema legado em aplicação moderna — foi exatamente o que fiz ao reconstruir um antigo sistema PHP de monitoramento em Next.js + TypeScript.
 
@@ -42,15 +42,13 @@ Gosto de transformar sistema legado em aplicação moderna — foi exatamente o 
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Composer](https://img.shields.io/badge/Composer-8854BB?style=for-the-badge&logo=composer&logoColor=white)](https://getcomposer.org/)
 
-### Front-end e mobile
+### Front-end e interface
 
 [![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
-[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
 [![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
-[![Kotlin](https://img.shields.io/badge/Kotlin-A97BFF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)](https://www.swift.org/)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
@@ -69,8 +67,6 @@ Gosto de transformar sistema legado em aplicação moderna — foi exatamente o 
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.kernel.org/)
 [![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/)
 
-> Kotlin, Swift e Objective-C aparecem nos runners nativos do app Flutter; C/C++ e Gradle fazem parte do código da engine/SDK do Flutter que venho estudando.
-
 ---
 
 ## 🚀 Projetos em destaque
@@ -80,9 +76,8 @@ Gosto de transformar sistema legado em aplicação moderna — foi exatamente o 
 | **FitAluno** | PWA mobile-first para alunos acompanharem treinos, plano e financeiro, com painel do instrutor e autenticação no Supabase. | TypeScript, React, Vite, Supabase | [Código](https://github.com/JulioAbreuCanalDev33/fitaluno-pwa) · [Demo](https://fitaluno.vercel.app) |
 | **Monitoramento Estruturado** | Gestão para empresas de vigilância: clientes, agentes, atendimentos, rondas, ocorrências, relatórios em PDF/Excel e RLS por organização. | TypeScript, Next.js, React, Supabase | [Código](https://github.com/JulioAbreuCanalDev33/-monitoramento-estruturado) · [Demo](https://monitoramento-estruturado.vercel.app) |
 | **Jandira Esportes** | Sistema de cadastro de atletas com PHP e banco SQL. | PHP, SQL | [Código](https://github.com/JulioAbreuCanalDev33/projeto_jandira) · [Demo](https://jandira-esportes.vercel.app) |
-| **Calculadora de Juros Compostos** | Meu primeiro app multiplataforma, com tema claro/escuro e runners Android/iOS. | Dart, Flutter | [Código](https://github.com/JulioAbreuCanalDev33/meu_primeiro_app) |
 
-Além desses, tenho diversos estudos e sistemas em **PHP estruturado, Laravel e Slim** (ocorrências, vigilância veicular, EAD, APIs REST com JWT) e um bot de suporte em **Python + Flask + NLTK**.
+Fora dos repositórios publicados, também já construí sistemas de ocorrências e vigilância veicular, plataforma EAD, APIs REST com JWT e um bot de suporte em **Python + Flask + NLTK** — estudos que moldaram minha base em back-end.
 
 ---
 
@@ -103,7 +98,6 @@ Além desses, tenho diversos estudos e sistemas em **PHP estruturado, Laravel e 
 - **TypeScript + React/Next.js** com Supabase, autenticação e Row Level Security.
 - **PWA** instalável, experiência mobile-first e modo offline.
 - **Modernização de legado**: PHP/MySQL → aplicações tipadas, testadas e seguras.
-- **Flutter/Dart** para experiências multiplataforma.
 - Código limpo, arquitetura sólida e documentação que realmente ajuda quem chega depois.
 
 ---
